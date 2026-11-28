@@ -1,0 +1,6 @@
+#include "mt7628an_tplink_tl-wr840n-v5.dts"
+
+/ {
+	compatible = "tplink,tl-wr840n-v6.2", "mediatek,mt7628an-soc";
+	model = "TP-Link TL-WR840N v6.2";
+};
