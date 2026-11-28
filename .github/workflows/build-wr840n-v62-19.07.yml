@@ -6,7 +6,7 @@ on:
 
 env:
   # Size of the "boot" partition ON YOUR ROUTER. Confirm with dmesg, then set 64 or 128.
-  BOOT_KB: "SET_ME"
+  BOOT_KB: "64"
 
 jobs:
   build:
