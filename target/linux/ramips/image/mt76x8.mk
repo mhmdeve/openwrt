@@ -1177,6 +1177,25 @@ define Device/tplink_tl-wr840n-v6
 endef
 TARGET_DEVICES += tplink_tl-wr840n-v6
 
+define Device/tplink_tl-wr840n-v6
+  $(Device/tplink-v2)
+  IMAGE_SIZE := 3904k
+  DEVICE_VENDOR := TP-Link
+  DEVICE_MODEL := TL-WR840N
+  DEVICE_VARIANT := v6.x
+  DEVICE_DTS := mt7628an_tplink_tl-wr840n-v6
+  TPLINK_FLASHLAYOUT := 4Mmtk
+  TPLINK_HWID := 0x08400006
+  TPLINK_HWREV := 0x1
+  TPLINK_HWREVADD := 0x7
+  TPLINK_HVERSION := 3
+  SUPPORTED_DEVICES += tplink,tl-wr840n-v6 tplink,tl-wr840n-v6.2
+  DEFAULT := n
+  IMAGES := sysupgrade.bin tftp-recovery.bin
+  IMAGE/tftp-recovery.bin := pad-extra 64k | $$(IMAGE/factory.bin)
+endef
+TARGET_DEVICES += tplink_tl-wr840n-v6
+
 define Device/tplink_tl-wr840n-v5
   $(Device/tplink-v2)
   IMAGE_SIZE := 3904k
