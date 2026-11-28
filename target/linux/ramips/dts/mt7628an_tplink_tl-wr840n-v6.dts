@@ -5,8 +5,8 @@
 #include <dt-bindings/leds/common.h>
 
 / {
-	compatible = "tplink,tl-wr840n-v5", "mediatek,mt7628an-soc";
-	model = "TP-Link TL-WR840N v5";
+	compatible = "tplink,tl-wr840n-v6", "mediatek,mt7628an-soc";
+	model = "TP-Link TL-WR840N v6.x";
 
 	aliases {
 		led-boot = &led_power_green;
